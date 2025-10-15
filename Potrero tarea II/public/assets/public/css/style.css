@@ -1,0 +1,15 @@
+*{
+    font-family: Arial, Helvetica, sans-serif;
+}
+h2 {
+    color: cadetblue;
+    font-size: 20px;
+}
+#titulo{
+    color: red;
+    font-size: 30px;
+}
+.parrafo{
+    color: blueviolet;
+    font-size: 18px;
+}
